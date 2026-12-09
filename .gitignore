@@ -1,0 +1,11 @@
+# Python / FastAPI
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
