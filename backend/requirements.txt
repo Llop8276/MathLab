@@ -1,3 +1,5 @@
 fastapi
 uvicorn
 sympy
+numpy
+matplotlib
