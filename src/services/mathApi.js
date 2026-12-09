@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://mathlab-api-pwg4.onrender.com";
 
 export async function calculateDerivative(expression, variable, order = 1) {
   const response = await fetch(`${API_URL}/derivatives`, {
