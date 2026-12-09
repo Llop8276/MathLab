@@ -15,7 +15,7 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=["*"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -97,7 +97,7 @@ def integrals(data: dict):
             status_code=400,
             detail=str(error)
         )
-        
+
 @app.post("/graphs")
 async def create_graph(request: Request):
     try:
